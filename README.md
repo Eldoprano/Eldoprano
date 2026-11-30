@@ -52,13 +52,13 @@
       Creator and visualization for lenticular postcards.
     </td>
     <td width="33%" valign="top">
-      <a href="https://eldoprano.github.io/test-drive-peru-A1/">
-        <img src="assets/screenshots/peru-driving.png" alt="Peru Driving Test" width="100%" />
+      <a href="https://github.com/Eldoprano/KomaHon">
+        <img src="assets/screenshots/komahon.png" alt="KomaHon" width="100%" />
       </a>
       <br />
-      <a href="https://github.com/Eldoprano/test-drive-peru-A1"><b>Peru Driving Test</b></a>
+      <a href="https://github.com/Eldoprano/KomaHon"><b>KomaHon</b></a>
       <br />
-      Page to practice the questions to get a Peruvian drivers licence.
+      Mihon-style manga app for Kobo e-readers, built on KOReader.
     </td>
   </tr>
   <tr>
